@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Victoria Rodrigues | RH & People Analytics</title>
+<meta name="description" content="Portfólio de Dashboards, Indicadores e Análise de Dados com foco em Recursos Humanos.">
+<meta property="og:title" content="Victoria Rodrigues | RH & People Analytics">
+<meta property="og:description" content="Portfólio de Dashboards, Indicadores e Análise de Dados.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%237c3aed'/%3E%3Cpath d='M8 24V16M16 24V8M24 24V13' stroke='%2322e6f5' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700;800&family=Manrope:wght@400;600;700&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header class="topo">
+  <a href="#inicio" class="marca" aria-label="Início"><i></i><i></i><i></i></a>
+  <button class="abrir" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">Menu</button>
+  <nav id="menu">
+    <a href="#sobre">Sobre</a><a href="#experiencia">Experiência</a><a href="#projetos">Projetos</a><a href="#competencias">Competências</a><a href="#contato" class="cta">Contato</a>
+  </nav>
+</header>
+
+<main>
+<section id="inicio" class="hero">
+  <p class="gigante" aria-hidden="true">PORTFÓLIO</p>
+  <div class="hero-grid">
+    <div class="hero-texto">
+      <h1 data-campo="nome"></h1>
+      <p class="cargo" data-campo="titulo"></p>
+      <blockquote data-campo="frase"></blockquote>
+      <div class="botoes"><a class="btn cheio" href="#projetos">Ver projetos</a><a class="btn" href="#contato">Falar comigo</a></div>
+    </div>
+    <figure class="retrato"><img data-foto alt="Foto da autora do portfólio" width="1200" height="1200"></figure>
+  </div>
+</section>
+
+<section id="sobre">
+  <h2>Sobre mim</h2>
+  <div class="grade duas">
+    <article class="painel" id="texto-sobre"></article>
+    <article class="painel"><h3>Formação</h3><ol class="linha" id="formacao"></ol><div class="chips" id="qualidades"></div></article>
+  </div>
+  <ol class="processo">
+    <li><b>1</b>Entender a necessidade</li><li><b>2</b>Organizar os dados</li><li><b>3</b>Definir indicadores</li><li><b>4</b>Visualizar e apoiar decisões</li>
+  </ol>
+</section>
+
+<section id="experiencia">
+  <h2>Experiência prática em RH</h2>
+  <p class="intro">Desenvolvi autonomia para organizar rotinas, iniciativa para propor melhorias e responsabilidade no cuidado com informações de pessoas.</p>
+  <div class="grade quatro" id="lista-exp"></div>
+</section>
+
+<section id="projetos">
+  <h2>Projetos</h2>
+  <div class="abas" id="filtro" role="group" aria-label="Filtrar projetos">
+    <button data-f="todos" aria-pressed="true">Todos</button><button data-f="real" aria-pressed="false">Realizados</button><button data-f="demo" aria-pressed="false">Demonstrativos</button>
+  </div>
+  <div class="grade tres" id="lista-projetos"></div>
+
+  <div class="estudo" id="projeto-01">
+    <div class="cabeca"><span class="selo real">Projeto real</span><h3>Projeto 01 · Aniversariantes e Custos</h3></div>
+    <p class="aviso">A prévia abaixo usa <strong>números fictícios</strong> para mostrar a estrutura sem expor dados de nenhuma organização.</p>
+    <div class="controles">
+      <label>Custo por kit (R$) <input type="number" id="custo" value="20" min="0" step="1" inputmode="decimal"></label>
+      <label>Confirmado até <select id="corte"></select></label>
+    </div>
+    <div class="grade kpis" id="kpis"></div>
+    <article class="painel">
+      <h4>Aniversariantes por mês</h4>
+      <div class="legenda"><span class="c1">Confirmado</span><span class="c2">Projetado</span></div>
+      <div id="graf-meses"></div>
+      <p class="leitura" id="detalhe" aria-live="polite">Toque em uma barra para ver o mês.</p>
+    </article>
+  </div>
+
+  <div class="estudo" id="projeto-02">
+    <div class="cabeca"><span class="selo demo">Estudo demonstrativo</span><h3>Projeto 02 · Indicadores de RH</h3></div>
+    <p class="aviso">Conceitos e gráficos de exemplo, com valores <strong>fictícios</strong>. Não representam resultados reais.</p>
+    <div class="abas" id="abas-rh" role="group" aria-label="Escolher indicador"></div>
+    <article class="painel duas-col">
+      <div><h4 id="kpi-nome"></h4><p id="kpi-desc"></p><p class="formula" id="kpi-formula"></p></div>
+      <div><p class="valor" id="kpi-valor"></p><div id="kpi-graf"></div></div>
+    </article>
+  </div>
+
+  <div class="estudo" id="projeto-03">
+    <div class="cabeca"><span class="selo demo">Estudo demonstrativo</span><h3>Projeto 03 · Análise de Dados e Performance</h3></div>
+    <div class="grade tres">
+      <article class="painel vazio"><h4>Análises</h4><div id="m1"></div><p>Próximo estudo em preparação.</p></article>
+      <article class="painel vazio"><h4>Dashboards</h4><div id="m2"></div><p>Próximo painel em preparação.</p></article>
+      <article class="painel vazio"><h4>Performance</h4><div id="m3"></div><p>Próxima análise em preparação.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="competencias">
+  <h2>Ferramentas e competências</h2>
+  <div class="grade tres" id="lista-ferramentas"></div>
+</section>
+
+<section id="contato" class="contato">
+  <p class="manuscrito">vamos conversar?</p>
+  <h2>Contato</h2>
+  <p>Aberta a oportunidades e projetos em RH, indicadores e dados.</p>
+  <div class="botoes">
+    <a class="btn cheio" id="l-email">Enviar e-mail</a>
+    <a class="btn" id="l-linkedin" target="_blank" rel="noopener">Ver LinkedIn</a>
+    <button class="btn" id="copiar">Copiar e-mail</button>
+  </div>
+  <p class="endereco" data-campo="email"></p>
+</section>
+</main>
+<footer>© <span id="ano"></span> <span data-campo="nome"></span></footer>
+<script src="dados.js"></script>
+<script src="site.js"></script>
+</body>
+</html>
